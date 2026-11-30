@@ -1,6 +1,27 @@
 {
- "maj": "2026-11-29 15:18",
+ "maj": "2026-11-30 18:47",
  "jeux": [
+  {
+   "id": 418330,
+   "nom": "Dragon Quest Monsters: The Withered World - Digital Deluxe Edition",
+   "date": "2026-12-01",
+   "genres": [],
+   "note": null,
+   "video": null,
+   "affiche": null
+  },
+  {
+   "id": 314449,
+   "nom": "Hela: Of Mice & Magic",
+   "date": "2026-12-01",
+   "genres": [
+    "Puzzle",
+    "Adventure"
+   ],
+   "note": null,
+   "video": "DwucUWsaBsU",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod34q.jpg"
+  },
   {
    "id": 430605,
    "nom": "Winx Club: Moonlight Quest",
@@ -24,6 +45,46 @@
    "note": null,
    "video": "KcMx1Pl5qDw",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocycc.jpg"
+  },
+  {
+   "id": 297597,
+   "nom": "Idle Breaker",
+   "date": "2026-11-28",
+   "genres": [
+    "Simulator",
+    "Adventure"
+   ],
+   "note": null,
+   "video": null,
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codf1p.jpg"
+  },
+  {
+   "id": 177207,
+   "nom": "Toziuha Night: Order of the Alchemists",
+   "date": "2026-11-27",
+   "genres": [
+    "Platform",
+    "Role-playing (RPG)",
+    "Adventure",
+    "Indie"
+   ],
+   "note": null,
+   "video": "ZrV2IHXvarM",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaa5u.jpg"
+  },
+  {
+   "id": 396106,
+   "nom": "Hotel Renovator Simulator",
+   "date": "2026-11-27",
+   "genres": [
+    "Simulator",
+    "Strategy",
+    "Adventure",
+    "Indie"
+   ],
+   "note": null,
+   "video": null,
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobx6s.jpg"
   },
   {
    "id": 368311,
@@ -50,6 +111,46 @@
    "note": null,
    "video": "hET4y_RyZkk",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9l27.jpg"
+  },
+  {
+   "id": 325496,
+   "nom": "Full Metal Sergeant 2",
+   "date": "2026-11-26",
+   "genres": [
+    "Simulator",
+    "Strategy"
+   ],
+   "note": null,
+   "video": null,
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobwub.jpg"
+  },
+  {
+   "id": 346205,
+   "nom": "Bogos Binted?",
+   "date": "2026-11-26",
+   "genres": [
+    "Simulator",
+    "Strategy",
+    "Indie",
+    "Card & Board Game"
+   ],
+   "note": null,
+   "video": "UCOGByeOEn0",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9z72.jpg"
+  },
+  {
+   "id": 106579,
+   "nom": "Bunny Minesweeper",
+   "date": "2026-11-26",
+   "genres": [
+    "Puzzle",
+    "Simulator",
+    "Strategy",
+    "Indie"
+   ],
+   "note": null,
+   "video": "QKTowDGwJx4",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2hwn.jpg"
   },
   {
    "id": 346998,
@@ -132,6 +233,7 @@
    "nom": "Station to Station",
    "date": "2026-11-26",
    "genres": [
+    "Puzzle",
     "Simulator",
     "Strategy",
     "Indie"
@@ -191,6 +293,30 @@
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2gw6.jpg"
   },
   {
+   "id": 317979,
+   "nom": "Storage Hunter Simulator",
+   "date": "2026-11-24",
+   "genres": [
+    "Simulator"
+   ],
+   "note": null,
+   "video": "QpqBBbwxz5M",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8v3f.jpg"
+  },
+  {
+   "id": 54424,
+   "nom": "Tales of Lagoona: Orphans of the Ocean",
+   "date": "2026-11-24",
+   "genres": [
+    "Puzzle",
+    "Adventure",
+    "Indie"
+   ],
+   "note": null,
+   "video": "IH32johTN4E",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co42wi.jpg"
+  },
+  {
    "id": 371729,
    "nom": "The Floor Above",
    "date": "2026-11-24",
@@ -214,6 +340,29 @@
    "note": null,
    "video": "LqnfudVwoHI",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa7pa.jpg"
+  },
+  {
+   "id": 321038,
+   "nom": "One Map: Never Ending Battle Royale",
+   "date": "2026-11-23",
+   "genres": [
+    "Shooter",
+    "Strategy"
+   ],
+   "note": null,
+   "video": null,
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8zt2.jpg"
+  },
+  {
+   "id": 289268,
+   "nom": "Final Apex",
+   "date": "2026-11-23",
+   "genres": [
+    "Racing"
+   ],
+   "note": null,
+   "video": null,
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7ua0.jpg"
   },
   {
    "id": 424308,
@@ -253,6 +402,45 @@
    "note": null,
    "video": null,
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgee.jpg"
+  },
+  {
+   "id": 429702,
+   "nom": "Ritebound",
+   "date": "2026-11-20",
+   "genres": [
+    "Platform",
+    "Puzzle",
+    "Strategy",
+    "Indie"
+   ],
+   "note": null,
+   "video": null,
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coddir.jpg"
+  },
+  {
+   "id": 391205,
+   "nom": "Escape: Immersion",
+   "date": "2026-11-20",
+   "genres": [
+    "Platform",
+    "Puzzle",
+    "Adventure",
+    "Indie"
+   ],
+   "note": null,
+   "video": "D210KppDd_s",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobksj.jpg"
+  },
+  {
+   "id": 192404,
+   "nom": "Elo 1100 Chess",
+   "date": "2026-11-20",
+   "genres": [
+    "Strategy"
+   ],
+   "note": null,
+   "video": null,
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co57mi.jpg"
   },
   {
    "id": 429340,
@@ -320,6 +508,18 @@
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv1v.jpg"
   },
   {
+   "id": 429701,
+   "nom": "Savoury Cascade",
+   "date": "2026-11-18",
+   "genres": [
+    "Puzzle",
+    "Indie"
+   ],
+   "note": null,
+   "video": null,
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coddip.jpg"
+  },
+  {
    "id": 331378,
    "nom": "Vice: Magic City Mayhem",
    "date": "2026-11-18",
@@ -344,6 +544,18 @@
    "note": null,
    "video": "rovuWnbKQ-k",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codchm.jpg"
+  },
+  {
+   "id": 416679,
+   "nom": "Tidy Up: Electronic Store Simulator",
+   "date": "2026-11-17",
+   "genres": [
+    "Simulator",
+    "Indie"
+   ],
+   "note": null,
+   "video": null,
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocyxw.jpg"
   },
   {
    "id": 266041,

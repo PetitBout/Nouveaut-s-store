@@ -1,6 +1,106 @@
 {
- "maj": "2026-12-02 01:44",
+ "maj": "2026-12-03 06:40",
  "jeux": [
+  {
+   "id": 371707,
+   "nom": "Breath of Life",
+   "date": "2026-12-04",
+   "genres": [
+    "Role-playing (RPG)",
+    "Hack and slash/Beat 'em up",
+    "Adventure",
+    "Indie"
+   ],
+   "note": null,
+   "video": "shMbmYSLQqY",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coanxk.jpg"
+  },
+  {
+   "id": 425539,
+   "nom": "Bleeding Nightmare",
+   "date": "2026-12-04",
+   "genres": [
+    "Adventure",
+    "Indie"
+   ],
+   "note": null,
+   "video": "ziC_nHYdwpg",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgfw.jpg"
+  },
+  {
+   "id": 237753,
+   "nom": "Tuesday Morning.",
+   "date": "2026-12-04",
+   "genres": [
+    "Adventure"
+   ],
+   "note": null,
+   "video": "Bj9Bccyh5x8",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co91c8.jpg"
+  },
+  {
+   "id": 420890,
+   "nom": "A Game About Digging A Hole Together",
+   "date": "2026-12-04",
+   "genres": [
+    "Simulator",
+    "Adventure"
+   ],
+   "note": null,
+   "video": "LGsw62S6H8I",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod0sp.jpg"
+  },
+  {
+   "id": 407730,
+   "nom": "LarsGadiel",
+   "date": "2026-12-04",
+   "genres": [
+    "Platform",
+    "Role-playing (RPG)",
+    "Adventure",
+    "Indie"
+   ],
+   "note": null,
+   "video": "X1ipuIerFT0",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocaq8.jpg"
+  },
+  {
+   "id": 152121,
+   "nom": "Survival Machine",
+   "date": "2026-12-04",
+   "genres": [
+    "Strategy",
+    "Adventure",
+    "Indie"
+   ],
+   "note": null,
+   "video": "ksEsK4SUanM",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9rau.jpg"
+  },
+  {
+   "id": 432634,
+   "nom": "Arcade Archives 2: Tecmo Cup",
+   "date": "2026-12-03",
+   "genres": [
+    "Sport",
+    "Arcade"
+   ],
+   "note": null,
+   "video": "KEErJywu9QI",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codu5v.jpg"
+  },
+  {
+   "id": 432632,
+   "nom": "Arcade Archives 2: XX Mission",
+   "date": "2026-12-03",
+   "genres": [
+    "Shooter",
+    "Arcade"
+   ],
+   "note": null,
+   "video": "ysMW1uSJth4",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codu5p.jpg"
+  },
   {
    "id": 244837,
    "nom": "Medieval Crafter: Blacksmith",
@@ -73,7 +173,7 @@
     "Simulator",
     "Adventure"
    ],
-   "note": null,
+   "note": 92,
    "video": "uUNypn7Moqo",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc78b.jpg"
   },
@@ -109,7 +209,7 @@
    "genres": [
     "Sport"
    ],
-   "note": null,
+   "note": 84,
    "video": "E1BTs3o6xC0",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codday.jpg"
   },
@@ -145,7 +245,7 @@
     "Platform",
     "Adventure"
    ],
-   "note": null,
+   "note": 90,
    "video": "w3JsAX5cuho",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc5tb.jpg"
   },
@@ -158,7 +258,7 @@
     "Adventure",
     "Indie"
    ],
-   "note": null,
+   "note": 88,
    "video": "MDjIQ89JEGE",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codssi.jpg"
   },
@@ -268,9 +368,12 @@
    "date": "2026-12-01",
    "genres": [
     "Puzzle",
-    "Adventure"
+    "Role-playing (RPG)",
+    "Simulator",
+    "Adventure",
+    "Indie"
    ],
-   "note": null,
+   "note": 85,
    "video": "DwucUWsaBsU",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod34q.jpg"
   },
@@ -718,85 +821,6 @@
    "note": null,
    "video": null,
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codczr.jpg"
-  },
-  {
-   "id": 430516,
-   "nom": "Kitsune Zero",
-   "date": "2026-11-19",
-   "genres": [
-    "Platform",
-    "Adventure",
-    "Indie"
-   ],
-   "note": null,
-   "video": "Ytbl6twcVuw",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codesv.jpg"
-  },
-  {
-   "id": 430446,
-   "nom": "Arcade Archives 2: Seicross",
-   "date": "2026-11-19",
-   "genres": [
-    "Shooter",
-    "Racing",
-    "Arcade"
-   ],
-   "note": null,
-   "video": "6svQ4cz2gd4",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codenq.jpg"
-  },
-  {
-   "id": 430444,
-   "nom": "Arcade Archives 2: TX-1 V.8",
-   "date": "2026-11-19",
-   "genres": [
-    "Racing",
-    "Arcade"
-   ],
-   "note": null,
-   "video": "MgjUEbpPXPs",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codenn.jpg"
-  },
-  {
-   "id": 286340,
-   "nom": "The House of Tesla: Definitive Edition",
-   "date": "2026-11-19",
-   "genres": [
-    "Point-and-click",
-    "Puzzle",
-    "Strategy",
-    "Adventure",
-    "Indie"
-   ],
-   "note": null,
-   "video": "9LR8SIjSN1s",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8tow.jpg"
-  },
-  {
-   "id": 407999,
-   "nom": "Grand Theft Auto VI: Ultimate Edition",
-   "date": "2026-11-19",
-   "genres": [
-    "Shooter",
-    "Racing",
-    "Adventure"
-   ],
-   "note": null,
-   "video": "QdBZY2fkU-0",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocver.jpg"
-  },
-  {
-   "id": 52189,
-   "nom": "Grand Theft Auto VI",
-   "date": "2026-11-19",
-   "genres": [
-    "Shooter",
-    "Racing",
-    "Adventure"
-   ],
-   "note": 97,
-   "video": "QdBZY2fkU-0",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv1v.jpg"
   }
  ]
 }

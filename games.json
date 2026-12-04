@@ -1,6 +1,18 @@
 {
- "maj": "2026-12-03 06:40",
+ "maj": "2026-12-04 14:32",
  "jeux": [
+  {
+   "id": 378243,
+   "nom": "Where the Heart Rests",
+   "date": "2026-12-04",
+   "genres": [
+    "Indie",
+    "Visual Novel"
+   ],
+   "note": null,
+   "video": "CpH0HJyxGD8",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coav9f.jpg"
+  },
   {
    "id": 371707,
    "nom": "Breath of Life",
@@ -174,7 +186,7 @@
     "Adventure"
    ],
    "note": 92,
-   "video": "uUNypn7Moqo",
+   "video": "daQ2WRPiK3U",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc78b.jpg"
   },
   {
@@ -221,7 +233,7 @@
     "Puzzle",
     "Adventure"
    ],
-   "note": null,
+   "note": 85,
    "video": "4W93fcDPhjc",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod0pb.jpg"
   },
@@ -246,7 +258,7 @@
     "Adventure"
    ],
    "note": 90,
-   "video": "w3JsAX5cuho",
+   "video": "BMMjk0lLbKs",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc5tb.jpg"
   },
   {
@@ -268,7 +280,9 @@
    "date": "2026-12-03",
    "genres": [
     "Platform",
-    "Adventure"
+    "Puzzle",
+    "Adventure",
+    "Indie"
    ],
    "note": null,
    "video": "9t7lnQHWjds",
@@ -352,6 +366,18 @@
    "note": null,
    "video": "ic6xb48XXhU",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8xa9.jpg"
+  },
+  {
+   "id": 262937,
+   "nom": "Technocide",
+   "date": "2026-12-01",
+   "genres": [
+    "Shooter",
+    "Indie"
+   ],
+   "note": null,
+   "video": "ZqZ6w0SLzHg",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co85d8.jpg"
   },
   {
    "id": 418330,
@@ -771,56 +797,6 @@
    "note": null,
    "video": null,
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgee.jpg"
-  },
-  {
-   "id": 429702,
-   "nom": "Ritebound",
-   "date": "2026-11-20",
-   "genres": [
-    "Platform",
-    "Puzzle",
-    "Strategy",
-    "Indie"
-   ],
-   "note": null,
-   "video": null,
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coddir.jpg"
-  },
-  {
-   "id": 391205,
-   "nom": "Escape: Immersion",
-   "date": "2026-11-20",
-   "genres": [
-    "Platform",
-    "Puzzle",
-    "Adventure",
-    "Indie"
-   ],
-   "note": null,
-   "video": "D210KppDd_s",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobksj.jpg"
-  },
-  {
-   "id": 192404,
-   "nom": "Elo 1100 Chess",
-   "date": "2026-11-20",
-   "genres": [
-    "Strategy"
-   ],
-   "note": null,
-   "video": null,
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co57mi.jpg"
-  },
-  {
-   "id": 429340,
-   "nom": "Geo Book",
-   "date": "2026-11-20",
-   "genres": [
-    "Quiz/Trivia"
-   ],
-   "note": null,
-   "video": null,
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codczr.jpg"
   }
  ]
 }

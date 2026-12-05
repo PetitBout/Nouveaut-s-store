@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-04 14:32",
+ "maj": "2026-12-05 15:23",
  "jeux": [
   {
    "id": 378243,
@@ -267,6 +267,7 @@
    "date": "2026-12-03",
    "genres": [
     "Platform",
+    "Role-playing (RPG)",
     "Adventure",
     "Indie"
    ],
@@ -784,19 +785,6 @@
    "note": null,
    "video": "H_nN_mJgWN8",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobncy.jpg"
-  },
-  {
-   "id": 431463,
-   "nom": "Not to Spec",
-   "date": "2026-11-21",
-   "genres": [
-    "Puzzle",
-    "Simulator",
-    "Indie"
-   ],
-   "note": null,
-   "video": null,
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgee.jpg"
   }
  ]
 }

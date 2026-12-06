@@ -1,6 +1,29 @@
 {
- "maj": "2026-12-05 15:23",
+ "maj": "2026-12-06 15:26",
  "jeux": [
+  {
+   "id": 404715,
+   "nom": "Attack on Titan 3",
+   "date": "2026-12-07",
+   "genres": [
+    "Hack and slash/Beat 'em up"
+   ],
+   "note": null,
+   "video": "k7UZfOozH5Q",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocn7y.jpg"
+  },
+  {
+   "id": 429328,
+   "nom": "Attack on Titan 3: Digital Deluxe Edition",
+   "date": "2026-12-07",
+   "genres": [
+    "Hack and slash/Beat 'em up",
+    "Adventure"
+   ],
+   "note": null,
+   "video": "k7UZfOozH5Q",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codcxt.jpg"
+  },
   {
    "id": 378243,
    "nom": "Where the Heart Rests",
@@ -493,6 +516,18 @@
    "note": null,
    "video": "hET4y_RyZkk",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9l27.jpg"
+  },
+  {
+   "id": 433291,
+   "nom": "Santa's Shop Tidy Up",
+   "date": "2026-11-26",
+   "genres": [
+    "Puzzle",
+    "Simulator"
+   ],
+   "note": null,
+   "video": null,
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codvcz.jpg"
   },
   {
    "id": 325496,

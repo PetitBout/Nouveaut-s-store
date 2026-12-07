@@ -1,6 +1,83 @@
 {
- "maj": "2026-12-06 15:26",
+ "maj": "2026-12-07 18:51",
  "jeux": [
+  {
+   "id": 130287,
+   "nom": "Raider Kid and the Ruby Chest",
+   "date": "2026-12-08",
+   "genres": [
+    "Platform",
+    "Adventure",
+    "Indie"
+   ],
+   "note": null,
+   "video": "UpdWrhigKno",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lxs.jpg"
+  },
+  {
+   "id": 370982,
+   "nom": "Pizza Slice",
+   "date": "2026-12-08",
+   "genres": [
+    "Simulator",
+    "Indie"
+   ],
+   "note": null,
+   "video": "l5SXvChTX4c",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coalk4.jpg"
+  },
+  {
+   "id": 143432,
+   "nom": "Elements Destiny",
+   "date": "2026-12-08",
+   "genres": [
+    "Role-playing (RPG)",
+    "Adventure",
+    "Indie"
+   ],
+   "note": null,
+   "video": "pq5bhtayPzs",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codenj.jpg"
+  },
+  {
+   "id": 289433,
+   "nom": "Don't Fret",
+   "date": "2026-12-08",
+   "genres": [
+    "Music",
+    "Puzzle",
+    "Adventure",
+    "Indie"
+   ],
+   "note": null,
+   "video": "KJ1zRWHP78A",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6xj.jpg"
+  },
+  {
+   "id": 10032,
+   "nom": "Ancestors: The Humankind Odyssey",
+   "date": "2026-12-08",
+   "genres": [
+    "Role-playing (RPG)",
+    "Adventure",
+    "Indie"
+   ],
+   "note": 65,
+   "video": "ucyi2WT7XwQ",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rg8.jpg"
+  },
+  {
+   "id": 408607,
+   "nom": "Guns of Eschaton",
+   "date": "2026-12-08",
+   "genres": [
+    "Shooter",
+    "Role-playing (RPG)"
+   ],
+   "note": null,
+   "video": "2H3tbbfQ5GI",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrqy.jpg"
+  },
   {
    "id": 404715,
    "nom": "Attack on Titan 3",
@@ -23,6 +100,19 @@
    "note": null,
    "video": "k7UZfOozH5Q",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codcxt.jpg"
+  },
+  {
+   "id": 433542,
+   "nom": "Traumabox",
+   "date": "2026-12-04",
+   "genres": [
+    "Shooter",
+    "Simulator",
+    "Indie"
+   ],
+   "note": null,
+   "video": null,
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codvso.jpg"
   },
   {
    "id": 378243,
@@ -55,8 +145,10 @@
    "nom": "Bleeding Nightmare",
    "date": "2026-12-04",
    "genres": [
+    "Puzzle",
     "Adventure",
-    "Indie"
+    "Indie",
+    "Visual Novel"
    ],
    "note": null,
    "video": "ziC_nHYdwpg",
@@ -358,7 +450,8 @@
    "genres": [
     "Platform",
     "Adventure",
-    "Indie"
+    "Indie",
+    "Arcade"
    ],
    "note": null,
    "video": "J942CyJzegY",
@@ -390,6 +483,18 @@
    "note": null,
    "video": "ic6xb48XXhU",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8xa9.jpg"
+  },
+  {
+   "id": 332383,
+   "nom": "Laundering Simulator",
+   "date": "2026-12-01",
+   "genres": [
+    "Simulator",
+    "Indie"
+   ],
+   "note": null,
+   "video": "KZj0bE3eslM",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9ffh.jpg"
   },
   {
    "id": 262937,
@@ -771,55 +876,6 @@
    "note": null,
    "video": "LqnfudVwoHI",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa7pa.jpg"
-  },
-  {
-   "id": 321038,
-   "nom": "One Map: Never Ending Battle Royale",
-   "date": "2026-11-23",
-   "genres": [
-    "Shooter",
-    "Strategy"
-   ],
-   "note": null,
-   "video": null,
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8zt2.jpg"
-  },
-  {
-   "id": 289268,
-   "nom": "Final Apex",
-   "date": "2026-11-23",
-   "genres": [
-    "Racing"
-   ],
-   "note": null,
-   "video": null,
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7ua0.jpg"
-  },
-  {
-   "id": 424308,
-   "nom": "What Do You Meme? The Video Game",
-   "date": "2026-11-23",
-   "genres": [
-    "Quiz/Trivia",
-    "Card & Board Game"
-   ],
-   "note": null,
-   "video": "8uOckOB-pEw",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod695.jpg"
-  },
-  {
-   "id": 391190,
-   "nom": "The Spotter: Dig or Die",
-   "date": "2026-11-23",
-   "genres": [
-    "Simulator",
-    "Strategy",
-    "Adventure",
-    "Indie"
-   ],
-   "note": null,
-   "video": "H_nN_mJgWN8",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobncy.jpg"
   }
  ]
 }

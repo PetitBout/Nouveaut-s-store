@@ -1,6 +1,58 @@
 {
- "maj": "2026-12-07 18:51",
+ "maj": "2026-12-08 17:54",
  "jeux": [
+  {
+   "id": 251927,
+   "nom": "Parcel Simulator",
+   "date": "2026-12-09",
+   "genres": [
+    "Simulator",
+    "Indie"
+   ],
+   "note": null,
+   "video": "hg5zlM40NL4",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9a4m.jpg"
+  },
+  {
+   "id": 258962,
+   "nom": "Wish Upon a Llama",
+   "date": "2026-12-09",
+   "genres": [
+    "Role-playing (RPG)",
+    "Simulator",
+    "Strategy",
+    "Indie"
+   ],
+   "note": null,
+   "video": "XZ2-4cmk_h4",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co957c.jpg"
+  },
+  {
+   "id": 391021,
+   "nom": "Yamigatari: For3st",
+   "date": "2026-12-09",
+   "genres": [
+    "Puzzle",
+    "Adventure",
+    "Indie",
+    "Visual Novel"
+   ],
+   "note": null,
+   "video": "Nha0eSk-nGw",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc19q.jpg"
+  },
+  {
+   "id": 312187,
+   "nom": "Ghost Keeper",
+   "date": "2026-12-08",
+   "genres": [
+    "Strategy",
+    "Indie"
+   ],
+   "note": null,
+   "video": "LVfs-iHNUvw",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobd1k.jpg"
+  },
   {
    "id": 130287,
    "nom": "Raider Kid and the Ruby Chest",
@@ -74,7 +126,7 @@
     "Shooter",
     "Role-playing (RPG)"
    ],
-   "note": null,
+   "note": 78,
    "video": "2H3tbbfQ5GI",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrqy.jpg"
   },
@@ -119,6 +171,7 @@
    "nom": "Where the Heart Rests",
    "date": "2026-12-04",
    "genres": [
+    "Adventure",
     "Indie",
     "Visual Novel"
    ],
@@ -300,7 +353,7 @@
     "Simulator",
     "Adventure"
    ],
-   "note": 92,
+   "note": 88,
    "video": "daQ2WRPiK3U",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc78b.jpg"
   },
@@ -372,7 +425,7 @@
     "Platform",
     "Adventure"
    ],
-   "note": 90,
+   "note": 91,
    "video": "BMMjk0lLbKs",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc5tb.jpg"
   },
@@ -477,6 +530,7 @@
    "date": "2026-12-02",
    "genres": [
     "Role-playing (RPG)",
+    "Simulator",
     "Adventure",
     "Indie"
    ],
@@ -631,7 +685,7 @@
     "Simulator"
    ],
    "note": null,
-   "video": null,
+   "video": "lNauV_iOReM",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codvcz.jpg"
   },
   {
@@ -813,69 +867,6 @@
    "note": 67,
    "video": "6kP3G5vO49A",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2gw6.jpg"
-  },
-  {
-   "id": 317979,
-   "nom": "Storage Hunter Simulator",
-   "date": "2026-11-24",
-   "genres": [
-    "Simulator"
-   ],
-   "note": null,
-   "video": "QpqBBbwxz5M",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8v3f.jpg"
-  },
-  {
-   "id": 54424,
-   "nom": "Tales of Lagoona: Orphans of the Ocean",
-   "date": "2026-11-24",
-   "genres": [
-    "Puzzle",
-    "Adventure",
-    "Indie"
-   ],
-   "note": null,
-   "video": "IH32johTN4E",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co42wi.jpg"
-  },
-  {
-   "id": 371729,
-   "nom": "The Floor Above",
-   "date": "2026-11-24",
-   "genres": [
-    "Simulator",
-    "Adventure",
-    "Indie"
-   ],
-   "note": null,
-   "video": "0l51Dcnp04w",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobvvr.jpg"
-  },
-  {
-   "id": 430796,
-   "nom": "A Fold Apart: Recrafted",
-   "date": "2026-11-24",
-   "genres": [
-    "Platform",
-    "Puzzle",
-    "Adventure",
-    "Indie"
-   ],
-   "note": null,
-   "video": "m2bw32wsyZA",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codf5e.jpg"
-  },
-  {
-   "id": 358766,
-   "nom": "Gothic 3 Classic",
-   "date": "2026-11-24",
-   "genres": [
-    "Role-playing (RPG)",
-    "Adventure"
-   ],
-   "note": null,
-   "video": "LqnfudVwoHI",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa7pa.jpg"
   }
  ]
 }

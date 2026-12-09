@@ -1,6 +1,152 @@
 {
- "maj": "2026-12-08 17:54",
+ "maj": "2026-12-09 20:18",
  "jeux": [
+  {
+   "id": 280931,
+   "nom": "Arctic Eggs",
+   "date": "2026-12-10",
+   "genres": [
+    "Simulator",
+    "Adventure",
+    "Indie"
+   ],
+   "note": null,
+   "video": "xOHTS88qHUo",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9cfd.jpg"
+  },
+  {
+   "id": 168662,
+   "nom": "Halver",
+   "date": "2026-12-10",
+   "genres": [
+    "Platform",
+    "Puzzle",
+    "Adventure",
+    "Indie",
+    "Arcade"
+   ],
+   "note": null,
+   "video": "GMft1PyOG3E",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4gtt.jpg"
+  },
+  {
+   "id": 427869,
+   "nom": "Winter Resort Simulator 3",
+   "date": "2026-12-10",
+   "genres": [
+    "Simulator"
+   ],
+   "note": null,
+   "video": "kWerjbm3mF4",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codeq9.jpg"
+  },
+  {
+   "id": 419356,
+   "nom": "Agent Skunk: Stink Ops",
+   "date": "2026-12-10",
+   "genres": [
+    "Adventure"
+   ],
+   "note": null,
+   "video": "QX8aFQoUcx4",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codekx.jpg"
+  },
+  {
+   "id": 395144,
+   "nom": "Shikhondo: Blue Pieta",
+   "date": "2026-12-10",
+   "genres": [
+    "Indie"
+   ],
+   "note": null,
+   "video": "lkf94fQY-Gk",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codddy.jpg"
+  },
+  {
+   "id": 429328,
+   "nom": "Attack on Titan 3: Digital Deluxe Edition",
+   "date": "2026-12-10",
+   "genres": [
+    "Hack and slash/Beat 'em up",
+    "Adventure"
+   ],
+   "note": null,
+   "video": "k7UZfOozH5Q",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codcxt.jpg"
+  },
+  {
+   "id": 236665,
+   "nom": "Professor Layton and the New World of Steam",
+   "date": "2026-12-10",
+   "genres": [
+    "Puzzle",
+    "Adventure"
+   ],
+   "note": null,
+   "video": "rC88zya7Ozg",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgg1.jpg"
+  },
+  {
+   "id": 277563,
+   "nom": "Aeruta",
+   "date": "2026-12-10",
+   "genres": [
+    "Platform",
+    "Role-playing (RPG)",
+    "Simulator",
+    "Adventure",
+    "Indie"
+   ],
+   "note": null,
+   "video": "e_er9QF9l0A",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobsls.jpg"
+  },
+  {
+   "id": 393269,
+   "nom": "Stage Tour",
+   "date": "2026-12-10",
+   "genres": [
+    "Music"
+   ],
+   "note": null,
+   "video": "4LwvzQVHpso",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocriy.jpg"
+  },
+  {
+   "id": 414245,
+   "nom": "Ninja Baseball League-Man: Bases Loaded",
+   "date": "2026-12-10",
+   "genres": [
+    "Hack and slash/Beat 'em up"
+   ],
+   "note": null,
+   "video": "-Lp94ENIF3M",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocqe8.jpg"
+  },
+  {
+   "id": 404715,
+   "nom": "Attack on Titan 3",
+   "date": "2026-12-10",
+   "genres": [
+    "Hack and slash/Beat 'em up"
+   ],
+   "note": null,
+   "video": "k7UZfOozH5Q",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocn7y.jpg"
+  },
+  {
+   "id": 199466,
+   "nom": "Border Town",
+   "date": "2026-12-09",
+   "genres": [
+    "Simulator",
+    "Adventure",
+    "Indie"
+   ],
+   "note": null,
+   "video": "oc2PX91pj74",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coag94.jpg"
+  },
   {
    "id": 251927,
    "nom": "Parcel Simulator",
@@ -25,7 +171,7 @@
    ],
    "note": null,
    "video": "XZ2-4cmk_h4",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co957c.jpg"
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codwjy.jpg"
   },
   {
    "id": 391021,
@@ -98,6 +244,7 @@
    "genres": [
     "Music",
     "Puzzle",
+    "Strategy",
     "Adventure",
     "Indie"
    ],
@@ -129,29 +276,6 @@
    "note": 78,
    "video": "2H3tbbfQ5GI",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrqy.jpg"
-  },
-  {
-   "id": 404715,
-   "nom": "Attack on Titan 3",
-   "date": "2026-12-07",
-   "genres": [
-    "Hack and slash/Beat 'em up"
-   ],
-   "note": null,
-   "video": "k7UZfOozH5Q",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocn7y.jpg"
-  },
-  {
-   "id": 429328,
-   "nom": "Attack on Titan 3: Digital Deluxe Edition",
-   "date": "2026-12-07",
-   "genres": [
-    "Hack and slash/Beat 'em up",
-    "Adventure"
-   ],
-   "note": null,
-   "video": "k7UZfOozH5Q",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codcxt.jpg"
   },
   {
    "id": 433542,
@@ -256,6 +380,18 @@
    "note": null,
    "video": "ksEsK4SUanM",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9rau.jpg"
+  },
+  {
+   "id": 415288,
+   "nom": "Quadrillion Carrots",
+   "date": "2026-12-03",
+   "genres": [
+    "Simulator",
+    "Indie"
+   ],
+   "note": null,
+   "video": "1KSRDOq-84Q",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod9ho.jpg"
   },
   {
    "id": 432634,
@@ -482,6 +618,19 @@
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coctri.jpg"
   },
   {
+   "id": 421974,
+   "nom": "Sort the Bunnies",
+   "date": "2026-12-02",
+   "genres": [
+    "Puzzle",
+    "Simulator",
+    "Indie"
+   ],
+   "note": null,
+   "video": null,
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod2kj.jpg"
+  },
+  {
    "id": 429123,
    "nom": "The Falconeer: Revolution Remaster",
    "date": "2026-12-02",
@@ -623,6 +772,19 @@
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codf1p.jpg"
   },
   {
+   "id": 368311,
+   "nom": "Arkheron",
+   "date": "2026-11-27",
+   "genres": [
+    "Fighting",
+    "Role-playing (RPG)",
+    "Tactical"
+   ],
+   "note": null,
+   "video": "2q-vxoejYf4",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod9ru.jpg"
+  },
+  {
    "id": 177207,
    "nom": "Toziuha Night: Order of the Alchemists",
    "date": "2026-11-27",
@@ -649,19 +811,6 @@
    "note": null,
    "video": null,
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobx6s.jpg"
-  },
-  {
-   "id": 368311,
-   "nom": "Arkheron",
-   "date": "2026-11-27",
-   "genres": [
-    "Fighting",
-    "Role-playing (RPG)",
-    "Tactical"
-   ],
-   "note": null,
-   "video": "2q-vxoejYf4",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod9ru.jpg"
   },
   {
    "id": 337088,
@@ -855,18 +1004,6 @@
    "note": null,
    "video": "MmGIw_Or_3o",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codd6x.jpg"
-  },
-  {
-   "id": 134587,
-   "nom": "Destruction AllStars",
-   "date": "2026-11-25",
-   "genres": [
-    "Racing",
-    "Sport"
-   ],
-   "note": 67,
-   "video": "6kP3G5vO49A",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2gw6.jpg"
   }
  ]
 }

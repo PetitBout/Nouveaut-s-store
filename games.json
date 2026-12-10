@@ -1,6 +1,97 @@
 {
- "maj": "2026-12-09 20:18",
+ "maj": "2026-12-10 22:12",
  "jeux": [
+  {
+   "id": 423385,
+   "nom": "Alphadia F",
+   "date": "2026-12-11",
+   "genres": [
+    "Role-playing (RPG)",
+    "Simulator",
+    "Adventure",
+    "Indie"
+   ],
+   "note": null,
+   "video": "g9rikwazR3M",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod56p.jpg"
+  },
+  {
+   "id": 430634,
+   "nom": "Gloosh!",
+   "date": "2026-12-11",
+   "genres": [
+    "Platform",
+    "Racing",
+    "Adventure",
+    "Indie",
+    "Arcade"
+   ],
+   "note": null,
+   "video": "PpcyFJSi_4E",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codex5.jpg"
+  },
+  {
+   "id": 127152,
+   "nom": "I Am Jesus Christ",
+   "date": "2026-12-11",
+   "genres": [
+    "Simulator",
+    "Adventure",
+    "Indie"
+   ],
+   "note": null,
+   "video": "2gQLDdSy2cU",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobvrb.jpg"
+  },
+  {
+   "id": 125642,
+   "nom": "Path of Exile 2",
+   "date": "2026-12-11",
+   "genres": [
+    "Role-playing (RPG)",
+    "Hack and slash/Beat 'em up",
+    "Adventure"
+   ],
+   "note": null,
+   "video": "9OosC1E8TVM",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8ae0.jpg"
+  },
+  {
+   "id": 303044,
+   "nom": "Robert on Earth",
+   "date": "2026-12-10",
+   "genres": [
+    "Role-playing (RPG)",
+    "Simulator",
+    "Indie"
+   ],
+   "note": null,
+   "video": "8OthhqKJTrU",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa6s8.jpg"
+  },
+  {
+   "id": 434199,
+   "nom": "Arcade Archives 2: Front Line",
+   "date": "2026-12-10",
+   "genres": [
+    "Shooter",
+    "Arcade"
+   ],
+   "note": null,
+   "video": null,
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codwzq.jpg"
+  },
+  {
+   "id": 434191,
+   "nom": "Arcade Archives 2: Space Chaser",
+   "date": "2026-12-10",
+   "genres": [
+    "Arcade"
+   ],
+   "note": null,
+   "video": "hvyMvqtjzsM",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codwz5.jpg"
+  },
   {
    "id": 280931,
    "nom": "Arctic Eggs",
@@ -133,6 +224,17 @@
    "note": null,
    "video": "k7UZfOozH5Q",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocn7y.jpg"
+  },
+  {
+   "id": 391841,
+   "nom": "Lost & Found: A This Bed We Made Story",
+   "date": "2026-12-09",
+   "genres": [
+    "Adventure"
+   ],
+   "note": null,
+   "video": "m04hIjQyP2Q",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobllh.jpg"
   },
   {
    "id": 199466,
@@ -824,186 +926,6 @@
    "note": null,
    "video": "hET4y_RyZkk",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9l27.jpg"
-  },
-  {
-   "id": 433291,
-   "nom": "Santa's Shop Tidy Up",
-   "date": "2026-11-26",
-   "genres": [
-    "Puzzle",
-    "Simulator"
-   ],
-   "note": null,
-   "video": "lNauV_iOReM",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codvcz.jpg"
-  },
-  {
-   "id": 325496,
-   "nom": "Full Metal Sergeant 2",
-   "date": "2026-11-26",
-   "genres": [
-    "Simulator",
-    "Strategy"
-   ],
-   "note": null,
-   "video": null,
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobwub.jpg"
-  },
-  {
-   "id": 346205,
-   "nom": "Bogos Binted?",
-   "date": "2026-11-26",
-   "genres": [
-    "Simulator",
-    "Strategy",
-    "Indie",
-    "Card & Board Game"
-   ],
-   "note": null,
-   "video": "UCOGByeOEn0",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9z72.jpg"
-  },
-  {
-   "id": 106579,
-   "nom": "Bunny Minesweeper",
-   "date": "2026-11-26",
-   "genres": [
-    "Puzzle",
-    "Simulator",
-    "Strategy",
-    "Indie"
-   ],
-   "note": null,
-   "video": "QKTowDGwJx4",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2hwn.jpg"
-  },
-  {
-   "id": 346998,
-   "nom": "Origament: A Paper Adventure",
-   "date": "2026-11-26",
-   "genres": [
-    "Platform",
-    "Adventure",
-    "Indie"
-   ],
-   "note": null,
-   "video": "33DyPRmztxI",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9wpt.jpg"
-  },
-  {
-   "id": 431483,
-   "nom": "Arcade Archives 2: Dirt Dash",
-   "date": "2026-11-26",
-   "genres": [
-    "Racing",
-    "Arcade"
-   ],
-   "note": null,
-   "video": "K2z5a4MIRoY",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgfr.jpg"
-  },
-  {
-   "id": 431481,
-   "nom": "Arcade Archives 2: Rainbow Islands",
-   "date": "2026-11-26",
-   "genres": [
-    "Platform",
-    "Arcade"
-   ],
-   "note": null,
-   "video": "oUH-rJc1NIo",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgfm.jpg"
-  },
-  {
-   "id": 138398,
-   "nom": "Antarctica 88",
-   "date": "2026-11-26",
-   "genres": [
-    "Shooter",
-    "Adventure",
-    "Indie"
-   ],
-   "note": null,
-   "video": "UjiHpiE4ZfY",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co57xx.jpg"
-  },
-  {
-   "id": 386228,
-   "nom": "Security 51",
-   "date": "2026-11-26",
-   "genres": [
-    "Point-and-click",
-    "Puzzle",
-    "Simulator",
-    "Strategy",
-    "Adventure"
-   ],
-   "note": null,
-   "video": "eXgMshF4k3g",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc8dk.jpg"
-  },
-  {
-   "id": 397811,
-   "nom": "Machine Party",
-   "date": "2026-11-26",
-   "genres": [
-    "Indie"
-   ],
-   "note": null,
-   "video": "OaemT0TlwIo",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobwhs.jpg"
-  },
-  {
-   "id": 250155,
-   "nom": "Station to Station",
-   "date": "2026-11-26",
-   "genres": [
-    "Puzzle",
-    "Simulator",
-    "Strategy",
-    "Indie"
-   ],
-   "note": 83,
-   "video": "e-FuDjteXxs",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgut.jpg"
-  },
-  {
-   "id": 425973,
-   "nom": "The Spectrum Retreat: Redux",
-   "date": "2026-11-26",
-   "genres": [
-    "Puzzle",
-    "Adventure",
-    "Indie"
-   ],
-   "note": null,
-   "video": "r5ttGGhxLRE",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod8yq.jpg"
-  },
-  {
-   "id": 399078,
-   "nom": "Reshine",
-   "date": "2026-11-26",
-   "genres": [
-    "Simulator",
-    "Indie"
-   ],
-   "note": null,
-   "video": "3NpQZF1IMmc",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobylu.jpg"
-  },
-  {
-   "id": 412114,
-   "nom": "Marupoyo: The Round Chick's Adventure",
-   "date": "2026-11-26",
-   "genres": [
-    "Platform",
-    "Adventure",
-    "Indie"
-   ],
-   "note": null,
-   "video": "MmGIw_Or_3o",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codd6x.jpg"
   }
  ]
 }

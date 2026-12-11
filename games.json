@@ -1,6 +1,39 @@
 {
- "maj": "2026-12-10 22:12",
+ "maj": "2026-12-11 23:04",
  "jeux": [
+  {
+   "id": 381282,
+   "nom": "Brew & Dash",
+   "date": "2026-12-11",
+   "genres": [
+    "Adventure",
+    "Indie",
+    "Arcade"
+   ],
+   "note": null,
+   "video": "sT9X6wg0ASs",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob0pv.jpg"
+  },
+  {
+   "id": 434483,
+   "nom": "Guilty Gear: Strive - Ragna the Bloodedge",
+   "date": "2026-12-11",
+   "genres": [],
+   "note": null,
+   "video": "-lld1OrRy3U",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxda.jpg"
+  },
+  {
+   "id": 434469,
+   "nom": "Full Throttle: All-American Racing",
+   "date": "2026-12-11",
+   "genres": [
+    "Racing"
+   ],
+   "note": null,
+   "video": "1ka_rslTJWo",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxbw.jpg"
+  },
   {
    "id": 423385,
    "nom": "Alphadia F",
@@ -221,7 +254,7 @@
    "genres": [
     "Hack and slash/Beat 'em up"
    ],
-   "note": null,
+   "note": 70,
    "video": "k7UZfOozH5Q",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocn7y.jpg"
   },
@@ -872,60 +905,6 @@
    "note": null,
    "video": null,
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codf1p.jpg"
-  },
-  {
-   "id": 368311,
-   "nom": "Arkheron",
-   "date": "2026-11-27",
-   "genres": [
-    "Fighting",
-    "Role-playing (RPG)",
-    "Tactical"
-   ],
-   "note": null,
-   "video": "2q-vxoejYf4",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod9ru.jpg"
-  },
-  {
-   "id": 177207,
-   "nom": "Toziuha Night: Order of the Alchemists",
-   "date": "2026-11-27",
-   "genres": [
-    "Platform",
-    "Role-playing (RPG)",
-    "Adventure",
-    "Indie"
-   ],
-   "note": null,
-   "video": "ZrV2IHXvarM",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaa5u.jpg"
-  },
-  {
-   "id": 396106,
-   "nom": "Hotel Renovator Simulator",
-   "date": "2026-11-27",
-   "genres": [
-    "Simulator",
-    "Strategy",
-    "Adventure",
-    "Indie"
-   ],
-   "note": null,
-   "video": null,
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobx6s.jpg"
-  },
-  {
-   "id": 337088,
-   "nom": "Mr. Elevator",
-   "date": "2026-11-27",
-   "genres": [
-    "Puzzle",
-    "Adventure",
-    "Indie"
-   ],
-   "note": null,
-   "video": "hET4y_RyZkk",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9l27.jpg"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-11 23:04",
+ "maj": "2026-12-12 21:50",
  "jeux": [
   {
    "id": 381282,
@@ -87,7 +87,7 @@
    ],
    "note": null,
    "video": "9OosC1E8TVM",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8ae0.jpg"
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxst.jpg"
   },
   {
    "id": 303044,
@@ -257,6 +257,40 @@
    "note": 70,
    "video": "k7UZfOozH5Q",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocn7y.jpg"
+  },
+  {
+   "id": 434684,
+   "nom": "Song Master",
+   "date": "2026-12-09",
+   "genres": [
+    "Role-playing (RPG)"
+   ],
+   "note": null,
+   "video": null,
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxnk.jpg"
+  },
+  {
+   "id": 434682,
+   "nom": "Trinea",
+   "date": "2026-12-09",
+   "genres": [
+    "Role-playing (RPG)"
+   ],
+   "note": null,
+   "video": null,
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxnf.jpg"
+  },
+  {
+   "id": 434668,
+   "nom": "Feda: The Emblem of Justice",
+   "date": "2026-12-09",
+   "genres": [
+    "Role-playing (RPG)",
+    "Strategy"
+   ],
+   "note": null,
+   "video": null,
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxmx.jpg"
   },
   {
    "id": 391841,
@@ -893,18 +927,6 @@
    "note": null,
    "video": "KcMx1Pl5qDw",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocycc.jpg"
-  },
-  {
-   "id": 297597,
-   "nom": "Idle Breaker",
-   "date": "2026-11-28",
-   "genres": [
-    "Simulator",
-    "Adventure"
-   ],
-   "note": null,
-   "video": null,
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codf1p.jpg"
   }
  ]
 }

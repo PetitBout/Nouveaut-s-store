@@ -1,6 +1,46 @@
 {
- "maj": "2026-12-12 21:50",
+ "maj": "2026-12-13 21:07",
  "jeux": [
+  {
+   "id": 386172,
+   "nom": "Stardust: Wish of Witch",
+   "date": "2026-12-14",
+   "genres": [
+    "Role-playing (RPG)",
+    "Strategy",
+    "Turn-based strategy (TBS)",
+    "Tactical",
+    "Indie"
+   ],
+   "note": null,
+   "video": "lP8qkw22iRg",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod5nd.jpg"
+  },
+  {
+   "id": 200611,
+   "nom": "Dome Keeper",
+   "date": "2026-12-14",
+   "genres": [
+    "Tactical",
+    "Indie",
+    "Arcade"
+   ],
+   "note": 80,
+   "video": "Rx4nzvJUjys",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4tbs.jpg"
+  },
+  {
+   "id": 343335,
+   "nom": "Silver Palace",
+   "date": "2026-12-14",
+   "genres": [
+    "Role-playing (RPG)",
+    "Adventure"
+   ],
+   "note": null,
+   "video": "ELC4r7fbKEQ",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxey.jpg"
+  },
   {
    "id": 381282,
    "nom": "Brew & Dash",
@@ -900,7 +940,7 @@
     "Adventure",
     "Indie"
    ],
-   "note": 85,
+   "note": 80,
    "video": "DwucUWsaBsU",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod34q.jpg"
   },

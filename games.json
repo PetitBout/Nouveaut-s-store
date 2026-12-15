@@ -1,6 +1,58 @@
 {
- "maj": "2026-12-13 21:07",
+ "maj": "2026-12-15 01:03",
  "jeux": [
+  {
+   "id": 428997,
+   "nom": "Haul Yeah!",
+   "date": "2026-12-16",
+   "genres": [
+    "Racing",
+    "Simulator",
+    "Indie"
+   ],
+   "note": null,
+   "video": "OED7YBF5Qa4",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codce4.jpg"
+  },
+  {
+   "id": 416114,
+   "nom": "Ratchet & Clank",
+   "date": "2026-12-15",
+   "genres": [
+    "Shooter",
+    "Platform",
+    "Adventure"
+   ],
+   "note": null,
+   "video": null,
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coctk4.jpg"
+  },
+  {
+   "id": 414849,
+   "nom": "Sanitarium Enhanced",
+   "date": "2026-12-15",
+   "genres": [
+    "Point-and-click",
+    "Puzzle",
+    "Adventure"
+   ],
+   "note": null,
+   "video": "LZBrSuQNEBU",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocr8u.jpg"
+  },
+  {
+   "id": 398212,
+   "nom": "You're Nuts!",
+   "date": "2026-12-15",
+   "genres": [
+    "Puzzle",
+    "Strategy",
+    "Adventure"
+   ],
+   "note": null,
+   "video": null,
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobx3o.jpg"
+  },
   {
    "id": 386172,
    "nom": "Stardust: Wish of Witch",
@@ -68,7 +120,9 @@
    "nom": "Full Throttle: All-American Racing",
    "date": "2026-12-11",
    "genres": [
-    "Racing"
+    "Racing",
+    "Sport",
+    "Arcade"
    ],
    "note": null,
    "video": "1ka_rslTJWo",
@@ -128,6 +182,15 @@
    "note": null,
    "video": "9OosC1E8TVM",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxst.jpg"
+  },
+  {
+   "id": 435489,
+   "nom": "Grocery Store Tidy Up",
+   "date": "2026-12-10",
+   "genres": [],
+   "note": null,
+   "video": null,
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codyi2.jpg"
   },
   {
    "id": 303044,
@@ -341,7 +404,7 @@
    ],
    "note": null,
    "video": "m04hIjQyP2Q",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobllh.jpg"
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cody1e.jpg"
   },
   {
    "id": 199466,
@@ -402,6 +465,7 @@
    "date": "2026-12-08",
    "genres": [
     "Strategy",
+    "Adventure",
     "Indie"
    ],
    "note": null,
@@ -485,6 +549,18 @@
    "note": 78,
    "video": "2H3tbbfQ5GI",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrqy.jpg"
+  },
+  {
+   "id": 323702,
+   "nom": "Block Jam",
+   "date": "2026-12-04",
+   "genres": [
+    "Puzzle",
+    "Strategy"
+   ],
+   "note": null,
+   "video": null,
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coduj0.jpg"
   },
   {
    "id": 433542,
@@ -599,7 +675,7 @@
     "Indie"
    ],
    "note": null,
-   "video": "1KSRDOq-84Q",
+   "video": "dzWSLlWxJxc",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod9ho.jpg"
   },
   {
@@ -895,78 +971,6 @@
    "note": null,
    "video": "ic6xb48XXhU",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8xa9.jpg"
-  },
-  {
-   "id": 332383,
-   "nom": "Laundering Simulator",
-   "date": "2026-12-01",
-   "genres": [
-    "Simulator",
-    "Indie"
-   ],
-   "note": null,
-   "video": "KZj0bE3eslM",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9ffh.jpg"
-  },
-  {
-   "id": 262937,
-   "nom": "Technocide",
-   "date": "2026-12-01",
-   "genres": [
-    "Shooter",
-    "Indie"
-   ],
-   "note": null,
-   "video": "ZqZ6w0SLzHg",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co85d8.jpg"
-  },
-  {
-   "id": 418330,
-   "nom": "Dragon Quest Monsters: The Withered World - Digital Deluxe Edition",
-   "date": "2026-12-01",
-   "genres": [],
-   "note": null,
-   "video": null,
-   "affiche": null
-  },
-  {
-   "id": 314449,
-   "nom": "Hela: Of Mice & Magic",
-   "date": "2026-12-01",
-   "genres": [
-    "Puzzle",
-    "Role-playing (RPG)",
-    "Simulator",
-    "Adventure",
-    "Indie"
-   ],
-   "note": 80,
-   "video": "DwucUWsaBsU",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod34q.jpg"
-  },
-  {
-   "id": 430605,
-   "nom": "Winx Club: Moonlight Quest",
-   "date": "2026-11-30",
-   "genres": [
-    "Adventure"
-   ],
-   "note": null,
-   "video": "ydpe5D9cd7s",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codevy.jpg"
-  },
-  {
-   "id": 339144,
-   "nom": "GrimKeep",
-   "date": "2026-11-30",
-   "genres": [
-    "Role-playing (RPG)",
-    "Adventure",
-    "Indie"
-   ],
-   "note": null,
-   "video": "KcMx1Pl5qDw",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocycc.jpg"
   }
  ]
 }

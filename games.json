@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16 02:04",
+ "maj": "2026-12-16 16:53",
  "jeux": [
   {
    "id": 433731,
@@ -53,6 +53,20 @@
    "note": null,
    "video": "Fkvrie168pI",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocuzx.jpg"
+  },
+  {
+   "id": 195883,
+   "nom": "Bokura",
+   "date": "2026-12-16",
+   "genres": [
+    "Platform",
+    "Puzzle",
+    "Adventure",
+    "Indie"
+   ],
+   "note": 90,
+   "video": "FgLyG8Ye94A",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4wx7.jpg"
   },
   {
    "id": 428997,

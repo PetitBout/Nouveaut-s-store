@@ -1,6 +1,59 @@
 {
- "maj": "2026-12-15 01:03",
+ "maj": "2026-12-16 02:04",
  "jeux": [
+  {
+   "id": 433731,
+   "nom": "Catch the Culprit: Detective Charlie & Revenger Sam",
+   "date": "2026-12-17",
+   "genres": [
+    "Puzzle",
+    "Adventure",
+    "Indie"
+   ],
+   "note": null,
+   "video": null,
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codw66.jpg"
+  },
+  {
+   "id": 410832,
+   "nom": "Aooni2",
+   "date": "2026-12-17",
+   "genres": [
+    "Role-playing (RPG)",
+    "Adventure",
+    "Indie"
+   ],
+   "note": null,
+   "video": null,
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocne5.jpg"
+  },
+  {
+   "id": 341884,
+   "nom": "Aooni: The Horror of Blueberry Onsen",
+   "date": "2026-12-17",
+   "genres": [
+    "Puzzle",
+    "Role-playing (RPG)",
+    "Adventure",
+    "Indie"
+   ],
+   "note": null,
+   "video": "nYt7vsyi9p4",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9qkk.jpg"
+  },
+  {
+   "id": 416842,
+   "nom": "PBA Pro Bowling 2027",
+   "date": "2026-12-17",
+   "genres": [
+    "Simulator",
+    "Sport",
+    "Indie"
+   ],
+   "note": null,
+   "video": "Fkvrie168pI",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocuzx.jpg"
+  },
   {
    "id": 428997,
    "nom": "Haul Yeah!",
@@ -50,8 +103,21 @@
     "Adventure"
    ],
    "note": null,
-   "video": null,
+   "video": "E0qkAFpVNL8",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobx3o.jpg"
+  },
+  {
+   "id": 411584,
+   "nom": "Titanic Escape Simulator",
+   "date": "2026-12-14",
+   "genres": [
+    "Simulator",
+    "Adventure",
+    "Indie"
+   ],
+   "note": null,
+   "video": "NYHUIkQNGGw",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocm0l.jpg"
   },
   {
    "id": 386172,
@@ -135,6 +201,7 @@
    "genres": [
     "Role-playing (RPG)",
     "Simulator",
+    "Turn-based strategy (TBS)",
     "Adventure",
     "Indie"
    ],
@@ -411,6 +478,7 @@
    "nom": "Border Town",
    "date": "2026-12-09",
    "genres": [
+    "Role-playing (RPG)",
     "Simulator",
     "Adventure",
     "Indie"
@@ -901,76 +969,6 @@
    "note": 80,
    "video": "Z1bxybh9DyE",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coctri.jpg"
-  },
-  {
-   "id": 421974,
-   "nom": "Sort the Bunnies",
-   "date": "2026-12-02",
-   "genres": [
-    "Puzzle",
-    "Simulator",
-    "Indie"
-   ],
-   "note": null,
-   "video": null,
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod2kj.jpg"
-  },
-  {
-   "id": 429123,
-   "nom": "The Falconeer: Revolution Remaster",
-   "date": "2026-12-02",
-   "genres": [
-    "Shooter",
-    "Role-playing (RPG)",
-    "Simulator",
-    "Adventure",
-    "Indie"
-   ],
-   "note": null,
-   "video": "3EErnxbh1Lc",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codcl8.jpg"
-  },
-  {
-   "id": 326858,
-   "nom": "Mombo Combo Legacy",
-   "date": "2026-12-02",
-   "genres": [
-    "Platform",
-    "Adventure",
-    "Indie",
-    "Arcade"
-   ],
-   "note": null,
-   "video": "J942CyJzegY",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9qbo.jpg"
-  },
-  {
-   "id": 259708,
-   "nom": "The Great Villainess: Strategy of Lily",
-   "date": "2026-12-02",
-   "genres": [
-    "Strategy",
-    "Turn-based strategy (TBS)",
-    "Tactical",
-    "Indie"
-   ],
-   "note": null,
-   "video": "I96VFH-7e_A",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co94v8.jpg"
-  },
-  {
-   "id": 293035,
-   "nom": "Luma Island",
-   "date": "2026-12-02",
-   "genres": [
-    "Role-playing (RPG)",
-    "Simulator",
-    "Adventure",
-    "Indie"
-   ],
-   "note": null,
-   "video": "ic6xb48XXhU",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8xa9.jpg"
   }
  ]
 }

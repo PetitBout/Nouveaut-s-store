@@ -1,6 +1,83 @@
 {
- "maj": "2026-12-16 16:53",
+ "maj": "2026-12-17 12:40",
  "jeux": [
+  {
+   "id": 143122,
+   "nom": "Race Condition",
+   "date": "2026-12-18",
+   "genres": [
+    "Racing",
+    "Simulator",
+    "Sport",
+    "Indie",
+    "Arcade"
+   ],
+   "note": null,
+   "video": "yjIMX-fbygs",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codz27.jpg"
+  },
+  {
+   "id": 273641,
+   "nom": "Iron Saga VS",
+   "date": "2026-12-18",
+   "genres": [
+    "Fighting"
+   ],
+   "note": null,
+   "video": "8Q2c_P0gz2Y",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9hws.jpg"
+  },
+  {
+   "id": 434654,
+   "nom": "The Preservation District",
+   "date": "2026-12-18",
+   "genres": [
+    "Puzzle",
+    "Adventure",
+    "Indie"
+   ],
+   "note": null,
+   "video": null,
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxmd.jpg"
+  },
+  {
+   "id": 257821,
+   "nom": "Dimensionals",
+   "date": "2026-12-18",
+   "genres": [
+    "Role-playing (RPG)",
+    "Strategy",
+    "Turn-based strategy (TBS)",
+    "Adventure",
+    "Indie"
+   ],
+   "note": null,
+   "video": "1P6_vbxux4k",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7vyu.jpg"
+  },
+  {
+   "id": 436108,
+   "nom": "Console Archives: Nekozamurai",
+   "date": "2026-12-17",
+   "genres": [
+    "Adventure"
+   ],
+   "note": null,
+   "video": "3NBOPiiJAPs",
+   "affiche": null
+  },
+  {
+   "id": 436069,
+   "nom": "Arcade Archives 2: Radical Radial",
+   "date": "2026-12-17",
+   "genres": [
+    "Shooter",
+    "Arcade"
+   ],
+   "note": null,
+   "video": "Q2y9eGj6_00",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codz4q.jpg"
+  },
   {
    "id": 433731,
    "nom": "Catch the Culprit: Detective Charlie & Revenger Sam",
@@ -125,6 +202,7 @@
    "nom": "Titanic Escape Simulator",
    "date": "2026-12-14",
    "genres": [
+    "Role-playing (RPG)",
     "Simulator",
     "Adventure",
     "Indie"
@@ -747,242 +825,6 @@
    "note": null,
    "video": "ksEsK4SUanM",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9rau.jpg"
-  },
-  {
-   "id": 415288,
-   "nom": "Quadrillion Carrots",
-   "date": "2026-12-03",
-   "genres": [
-    "Simulator",
-    "Indie"
-   ],
-   "note": null,
-   "video": "dzWSLlWxJxc",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod9ho.jpg"
-  },
-  {
-   "id": 432634,
-   "nom": "Arcade Archives 2: Tecmo Cup",
-   "date": "2026-12-03",
-   "genres": [
-    "Sport",
-    "Arcade"
-   ],
-   "note": null,
-   "video": "KEErJywu9QI",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codu5v.jpg"
-  },
-  {
-   "id": 432632,
-   "nom": "Arcade Archives 2: XX Mission",
-   "date": "2026-12-03",
-   "genres": [
-    "Shooter",
-    "Arcade"
-   ],
-   "note": null,
-   "video": "ysMW1uSJth4",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codu5p.jpg"
-  },
-  {
-   "id": 244837,
-   "nom": "Medieval Crafter: Blacksmith",
-   "date": "2026-12-03",
-   "genres": [
-    "Simulator",
-    "Indie"
-   ],
-   "note": null,
-   "video": "Ew-zi1uiL0Y",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8c5b.jpg"
-  },
-  {
-   "id": 329383,
-   "nom": "CitaDrill",
-   "date": "2026-12-03",
-   "genres": [
-    "Strategy",
-    "Adventure",
-    "Indie"
-   ],
-   "note": null,
-   "video": "wwhmnPQfsOY",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod1ct.jpg"
-  },
-  {
-   "id": 334695,
-   "nom": "Thysiastery",
-   "date": "2026-12-03",
-   "genres": [
-    "Role-playing (RPG)",
-    "Turn-based strategy (TBS)",
-    "Indie"
-   ],
-   "note": null,
-   "video": "3-bNdy8ZEDo",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9k5i.jpg"
-  },
-  {
-   "id": 146042,
-   "nom": "Zero Hour",
-   "date": "2026-12-03",
-   "genres": [
-    "Shooter",
-    "Simulator",
-    "Strategy",
-    "Tactical"
-   ],
-   "note": null,
-   "video": "at4H0RzMbyI",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2yeh.jpg"
-  },
-  {
-   "id": 428721,
-   "nom": "Thief: The Dark Project Remastered - Digital Deluxe Edition",
-   "date": "2026-12-03",
-   "genres": [
-    "Simulator",
-    "Adventure"
-   ],
-   "note": null,
-   "video": "T58V1rtLugU",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codcde.jpg"
-  },
-  {
-   "id": 405156,
-   "nom": "Thief: The Dark Project Remastered",
-   "date": "2026-12-03",
-   "genres": [
-    "Simulator",
-    "Adventure"
-   ],
-   "note": 88,
-   "video": "daQ2WRPiK3U",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc78b.jpg"
-  },
-  {
-   "id": 325202,
-   "nom": "The Dark Queen of Mortholme",
-   "date": "2026-12-03",
-   "genres": [
-    "Role-playing (RPG)",
-    "Adventure",
-    "Indie"
-   ],
-   "note": null,
-   "video": "6CuyPGF6CSg",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9ck1.jpg"
-  },
-  {
-   "id": 333201,
-   "nom": "Edge of Memories",
-   "date": "2026-12-03",
-   "genres": [
-    "Role-playing (RPG)",
-    "Adventure"
-   ],
-   "note": null,
-   "video": "Vk8JHTjxoHw",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9gem.jpg"
-  },
-  {
-   "id": 362044,
-   "nom": "Freestyle Football 2",
-   "date": "2026-12-03",
-   "genres": [
-    "Sport"
-   ],
-   "note": 84,
-   "video": "E1BTs3o6xC0",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codday.jpg"
-  },
-  {
-   "id": 288479,
-   "nom": "Waltz and Jam",
-   "date": "2026-12-03",
-   "genres": [
-    "Puzzle",
-    "Adventure"
-   ],
-   "note": 85,
-   "video": "4W93fcDPhjc",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod0pb.jpg"
-  },
-  {
-   "id": 403490,
-   "nom": "Rayman Origins: Enhanced Edition",
-   "date": "2026-12-03",
-   "genres": [
-    "Platform",
-    "Adventure"
-   ],
-   "note": null,
-   "video": "qresYv8AuzI",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc4uv.jpg"
-  },
-  {
-   "id": 404044,
-   "nom": "Rayman Legends Retold",
-   "date": "2026-12-03",
-   "genres": [
-    "Platform",
-    "Adventure"
-   ],
-   "note": 91,
-   "video": "BMMjk0lLbKs",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc5tb.jpg"
-  },
-  {
-   "id": 280572,
-   "nom": "Aeterna Lucis",
-   "date": "2026-12-03",
-   "genres": [
-    "Platform",
-    "Role-playing (RPG)",
-    "Adventure",
-    "Indie"
-   ],
-   "note": 88,
-   "video": "MDjIQ89JEGE",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codssi.jpg"
-  },
-  {
-   "id": 188897,
-   "nom": "Fall Up",
-   "date": "2026-12-03",
-   "genres": [
-    "Platform",
-    "Puzzle",
-    "Adventure",
-    "Indie"
-   ],
-   "note": null,
-   "video": "9t7lnQHWjds",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8u1g.jpg"
-  },
-  {
-   "id": 406115,
-   "nom": "Sombras: Negative Frames",
-   "date": "2026-12-03",
-   "genres": [
-    "Simulator",
-    "Adventure"
-   ],
-   "note": null,
-   "video": "rtnB_MqJm2o",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod36z.jpg"
-  },
-  {
-   "id": 403174,
-   "nom": "Dragon Quest Monsters: The Withered World",
-   "date": "2026-12-03",
-   "genres": [
-    "Role-playing (RPG)",
-    "Adventure"
-   ],
-   "note": 80,
-   "video": "Z1bxybh9DyE",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coctri.jpg"
   }
  ]
 }

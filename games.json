@@ -1,6 +1,18 @@
 {
- "maj": "2026-12-17 12:40",
+ "maj": "2026-12-18 12:16",
  "jeux": [
+  {
+   "id": 68465,
+   "nom": "Legend of Hand",
+   "date": "2026-12-18",
+   "genres": [
+    "Role-playing (RPG)",
+    "Adventure"
+   ],
+   "note": null,
+   "video": "RIh9QqIcSBs",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzjt.jpg"
+  },
   {
    "id": 143122,
    "nom": "Race Condition",
@@ -64,7 +76,19 @@
    ],
    "note": null,
    "video": "3NBOPiiJAPs",
-   "affiche": null
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzgo.jpg"
+  },
+  {
+   "id": 436072,
+   "nom": "Arcade Archives 2: Ridge Racer 2",
+   "date": "2026-12-17",
+   "genres": [
+    "Racing",
+    "Arcade"
+   ],
+   "note": null,
+   "video": "Q0umJ4DNG5I",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codz4v.jpg"
   },
   {
    "id": 436069,
@@ -130,6 +154,17 @@
    "note": null,
    "video": "Fkvrie168pI",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocuzx.jpg"
+  },
+  {
+   "id": 27741,
+   "nom": "Darwin Project",
+   "date": "2026-12-16",
+   "genres": [
+    "Indie"
+   ],
+   "note": null,
+   "video": "q03aGIxfel8",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coctr8.jpg"
   },
   {
    "id": 195883,
@@ -341,6 +376,43 @@
    "note": null,
    "video": "9OosC1E8TVM",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxst.jpg"
+  },
+  {
+   "id": 538,
+   "nom": "BioShock Infinite",
+   "date": "2026-12-10",
+   "genres": [
+    "Shooter",
+    "Adventure"
+   ],
+   "note": 93,
+   "video": "5gBVZj6ROV0",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2n12.jpg"
+  },
+  {
+   "id": 34294,
+   "nom": "BioShock 2 Remastered",
+   "date": "2026-12-10",
+   "genres": [
+    "Shooter",
+    "Role-playing (RPG)"
+   ],
+   "note": null,
+   "video": null,
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co54yw.jpg"
+  },
+  {
+   "id": 34293,
+   "nom": "BioShock Remastered",
+   "date": "2026-12-10",
+   "genres": [
+    "Shooter",
+    "Role-playing (RPG)",
+    "Adventure"
+   ],
+   "note": null,
+   "video": "BnI4Q59i7W4",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co54yu.jpg"
   },
   {
    "id": 435489,
@@ -709,122 +781,6 @@
    "note": 78,
    "video": "2H3tbbfQ5GI",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrqy.jpg"
-  },
-  {
-   "id": 323702,
-   "nom": "Block Jam",
-   "date": "2026-12-04",
-   "genres": [
-    "Puzzle",
-    "Strategy"
-   ],
-   "note": null,
-   "video": null,
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coduj0.jpg"
-  },
-  {
-   "id": 433542,
-   "nom": "Traumabox",
-   "date": "2026-12-04",
-   "genres": [
-    "Shooter",
-    "Simulator",
-    "Indie"
-   ],
-   "note": null,
-   "video": null,
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codvso.jpg"
-  },
-  {
-   "id": 378243,
-   "nom": "Where the Heart Rests",
-   "date": "2026-12-04",
-   "genres": [
-    "Adventure",
-    "Indie",
-    "Visual Novel"
-   ],
-   "note": null,
-   "video": "CpH0HJyxGD8",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coav9f.jpg"
-  },
-  {
-   "id": 371707,
-   "nom": "Breath of Life",
-   "date": "2026-12-04",
-   "genres": [
-    "Role-playing (RPG)",
-    "Hack and slash/Beat 'em up",
-    "Adventure",
-    "Indie"
-   ],
-   "note": null,
-   "video": "shMbmYSLQqY",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coanxk.jpg"
-  },
-  {
-   "id": 425539,
-   "nom": "Bleeding Nightmare",
-   "date": "2026-12-04",
-   "genres": [
-    "Puzzle",
-    "Adventure",
-    "Indie",
-    "Visual Novel"
-   ],
-   "note": null,
-   "video": "ziC_nHYdwpg",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgfw.jpg"
-  },
-  {
-   "id": 237753,
-   "nom": "Tuesday Morning.",
-   "date": "2026-12-04",
-   "genres": [
-    "Adventure"
-   ],
-   "note": null,
-   "video": "Bj9Bccyh5x8",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co91c8.jpg"
-  },
-  {
-   "id": 420890,
-   "nom": "A Game About Digging A Hole Together",
-   "date": "2026-12-04",
-   "genres": [
-    "Simulator",
-    "Adventure"
-   ],
-   "note": null,
-   "video": "LGsw62S6H8I",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod0sp.jpg"
-  },
-  {
-   "id": 407730,
-   "nom": "LarsGadiel",
-   "date": "2026-12-04",
-   "genres": [
-    "Platform",
-    "Role-playing (RPG)",
-    "Adventure",
-    "Indie"
-   ],
-   "note": null,
-   "video": "X1ipuIerFT0",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocaq8.jpg"
-  },
-  {
-   "id": 152121,
-   "nom": "Survival Machine",
-   "date": "2026-12-04",
-   "genres": [
-    "Strategy",
-    "Adventure",
-    "Indie"
-   ],
-   "note": null,
-   "video": "ksEsK4SUanM",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9rau.jpg"
   }
  ]
 }

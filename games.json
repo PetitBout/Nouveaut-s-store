@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18 12:16",
+ "maj": "2026-12-19 11:42",
  "jeux": [
   {
    "id": 68465,
@@ -154,6 +154,17 @@
    "note": null,
    "video": "Fkvrie168pI",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocuzx.jpg"
+  },
+  {
+   "id": 432907,
+   "nom": "Ikki",
+   "date": "2026-12-16",
+   "genres": [
+    "Arcade"
+   ],
+   "note": null,
+   "video": null,
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codul5.jpg"
   },
   {
    "id": 27741,

@@ -1,6 +1,20 @@
 {
- "maj": "2026-12-19 11:42",
+ "maj": "2026-12-20 11:50",
  "jeux": [
+  {
+   "id": 330638,
+   "nom": "Cast n Chill",
+   "date": "2026-12-21",
+   "genres": [
+    "Role-playing (RPG)",
+    "Simulator",
+    "Sport",
+    "Indie"
+   ],
+   "note": null,
+   "video": "RP7JuJA-HgE",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9ssc.jpg"
+  },
   {
    "id": 68465,
    "nom": "Legend of Hand",
@@ -302,6 +316,7 @@
    "nom": "Brew & Dash",
    "date": "2026-12-11",
    "genres": [
+    "Racing",
     "Adventure",
     "Indie",
     "Arcade"
@@ -549,7 +564,8 @@
    "date": "2026-12-10",
    "genres": [
     "Puzzle",
-    "Adventure"
+    "Adventure",
+    "Visual Novel"
    ],
    "note": null,
    "video": "rC88zya7Ozg",
@@ -577,7 +593,7 @@
    "genres": [
     "Music"
    ],
-   "note": null,
+   "note": 70,
    "video": "4LwvzQVHpso",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocriy.jpg"
   },

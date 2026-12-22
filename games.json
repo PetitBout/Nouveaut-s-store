@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21 14:39",
+ "maj": "2026-12-22 13:43",
  "jeux": [
   {
    "id": 330638,
@@ -717,97 +717,6 @@
    "note": null,
    "video": "Nha0eSk-nGw",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc19q.jpg"
-  },
-  {
-   "id": 312187,
-   "nom": "Ghost Keeper",
-   "date": "2026-12-08",
-   "genres": [
-    "Strategy",
-    "Adventure",
-    "Indie"
-   ],
-   "note": null,
-   "video": "LVfs-iHNUvw",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobd1k.jpg"
-  },
-  {
-   "id": 130287,
-   "nom": "Raider Kid and the Ruby Chest",
-   "date": "2026-12-08",
-   "genres": [
-    "Platform",
-    "Adventure",
-    "Indie"
-   ],
-   "note": null,
-   "video": "UpdWrhigKno",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lxs.jpg"
-  },
-  {
-   "id": 370982,
-   "nom": "Pizza Slice",
-   "date": "2026-12-08",
-   "genres": [
-    "Simulator",
-    "Indie"
-   ],
-   "note": null,
-   "video": "l5SXvChTX4c",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coalk4.jpg"
-  },
-  {
-   "id": 143432,
-   "nom": "Elements Destiny",
-   "date": "2026-12-08",
-   "genres": [
-    "Role-playing (RPG)",
-    "Adventure",
-    "Indie"
-   ],
-   "note": null,
-   "video": "pq5bhtayPzs",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codenj.jpg"
-  },
-  {
-   "id": 289433,
-   "nom": "Don't Fret",
-   "date": "2026-12-08",
-   "genres": [
-    "Music",
-    "Puzzle",
-    "Strategy",
-    "Adventure",
-    "Indie"
-   ],
-   "note": null,
-   "video": "KJ1zRWHP78A",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6xj.jpg"
-  },
-  {
-   "id": 10032,
-   "nom": "Ancestors: The Humankind Odyssey",
-   "date": "2026-12-08",
-   "genres": [
-    "Role-playing (RPG)",
-    "Adventure",
-    "Indie"
-   ],
-   "note": 65,
-   "video": "ucyi2WT7XwQ",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rg8.jpg"
-  },
-  {
-   "id": 408607,
-   "nom": "Guns of Eschaton",
-   "date": "2026-12-08",
-   "genres": [
-    "Shooter",
-    "Role-playing (RPG)"
-   ],
-   "note": 78,
-   "video": "2H3tbbfQ5GI",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrqy.jpg"
   }
  ]
 }

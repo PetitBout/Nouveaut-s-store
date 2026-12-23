@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-22 13:43",
+ "maj": "2026-12-23 13:24",
  "jeux": [
   {
    "id": 330638,
@@ -219,6 +219,15 @@
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codce4.jpg"
   },
   {
+   "id": 438068,
+   "nom": "Little YAYMEE! Village",
+   "date": "2026-12-15",
+   "genres": [],
+   "note": null,
+   "video": "2CZRtHES1pw",
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe1e2.jpg"
+  },
+  {
    "id": 416114,
    "nom": "Ratchet & Clank",
    "date": "2026-12-15",
@@ -310,6 +319,17 @@
    "note": null,
    "video": "ELC4r7fbKEQ",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxey.jpg"
+  },
+  {
+   "id": 104277,
+   "nom": "Golf Orbit",
+   "date": "2026-12-11",
+   "genres": [
+    "Sport"
+   ],
+   "note": null,
+   "video": null,
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codx14.jpg"
   },
   {
    "id": 381282,
@@ -618,105 +638,6 @@
    "note": 70,
    "video": "k7UZfOozH5Q",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocn7y.jpg"
-  },
-  {
-   "id": 434684,
-   "nom": "Song Master",
-   "date": "2026-12-09",
-   "genres": [
-    "Role-playing (RPG)"
-   ],
-   "note": null,
-   "video": null,
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxnk.jpg"
-  },
-  {
-   "id": 434682,
-   "nom": "Trinea",
-   "date": "2026-12-09",
-   "genres": [
-    "Role-playing (RPG)"
-   ],
-   "note": null,
-   "video": null,
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxnf.jpg"
-  },
-  {
-   "id": 434668,
-   "nom": "Feda: The Emblem of Justice",
-   "date": "2026-12-09",
-   "genres": [
-    "Role-playing (RPG)",
-    "Strategy"
-   ],
-   "note": null,
-   "video": null,
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxmx.jpg"
-  },
-  {
-   "id": 391841,
-   "nom": "Lost & Found: A This Bed We Made Story",
-   "date": "2026-12-09",
-   "genres": [
-    "Adventure"
-   ],
-   "note": null,
-   "video": "m04hIjQyP2Q",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cody1e.jpg"
-  },
-  {
-   "id": 199466,
-   "nom": "Border Town",
-   "date": "2026-12-09",
-   "genres": [
-    "Role-playing (RPG)",
-    "Simulator",
-    "Adventure",
-    "Indie"
-   ],
-   "note": null,
-   "video": "oc2PX91pj74",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coag94.jpg"
-  },
-  {
-   "id": 251927,
-   "nom": "Parcel Simulator",
-   "date": "2026-12-09",
-   "genres": [
-    "Simulator",
-    "Indie"
-   ],
-   "note": null,
-   "video": "hg5zlM40NL4",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9a4m.jpg"
-  },
-  {
-   "id": 258962,
-   "nom": "Wish Upon a Llama",
-   "date": "2026-12-09",
-   "genres": [
-    "Role-playing (RPG)",
-    "Simulator",
-    "Strategy",
-    "Indie"
-   ],
-   "note": null,
-   "video": "XZ2-4cmk_h4",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codwjy.jpg"
-  },
-  {
-   "id": 391021,
-   "nom": "Yamigatari: For3st",
-   "date": "2026-12-09",
-   "genres": [
-    "Puzzle",
-    "Adventure",
-    "Indie",
-    "Visual Novel"
-   ],
-   "note": null,
-   "video": "Nha0eSk-nGw",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc19q.jpg"
   }
  ]
 }

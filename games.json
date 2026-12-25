@@ -1,6 +1,21 @@
 {
- "maj": "2026-12-24 13:31",
+ "maj": "2026-12-25 13:22",
  "jeux": [
+  {
+   "id": 375422,
+   "nom": "Heavy Duty",
+   "date": "2026-12-26",
+   "genres": [
+    "Puzzle",
+    "Racing",
+    "Simulator",
+    "Sport",
+    "Arcade"
+   ],
+   "note": null,
+   "video": null,
+   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/coayvx.jpg"
+  },
   {
    "id": 438148,
    "nom": "Arcade Archives 2: Gaiapolis",
@@ -379,109 +394,6 @@
    "note": null,
    "video": "ELC4r7fbKEQ",
    "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxey.jpg"
-  },
-  {
-   "id": 104277,
-   "nom": "Golf Orbit",
-   "date": "2026-12-11",
-   "genres": [
-    "Sport"
-   ],
-   "note": null,
-   "video": null,
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codx14.jpg"
-  },
-  {
-   "id": 381282,
-   "nom": "Brew & Dash",
-   "date": "2026-12-11",
-   "genres": [
-    "Racing",
-    "Adventure",
-    "Indie",
-    "Arcade"
-   ],
-   "note": null,
-   "video": "sT9X6wg0ASs",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob0pv.jpg"
-  },
-  {
-   "id": 434483,
-   "nom": "Guilty Gear: Strive - Ragna the Bloodedge",
-   "date": "2026-12-11",
-   "genres": [],
-   "note": null,
-   "video": "-lld1OrRy3U",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxda.jpg"
-  },
-  {
-   "id": 434469,
-   "nom": "Full Throttle: All-American Racing",
-   "date": "2026-12-11",
-   "genres": [
-    "Racing",
-    "Sport",
-    "Arcade"
-   ],
-   "note": null,
-   "video": "1ka_rslTJWo",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxbw.jpg"
-  },
-  {
-   "id": 423385,
-   "nom": "Alphadia F",
-   "date": "2026-12-11",
-   "genres": [
-    "Role-playing (RPG)",
-    "Simulator",
-    "Turn-based strategy (TBS)",
-    "Adventure",
-    "Indie"
-   ],
-   "note": null,
-   "video": "g9rikwazR3M",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod56p.jpg"
-  },
-  {
-   "id": 430634,
-   "nom": "Gloosh!",
-   "date": "2026-12-11",
-   "genres": [
-    "Platform",
-    "Racing",
-    "Adventure",
-    "Indie",
-    "Arcade"
-   ],
-   "note": null,
-   "video": "PpcyFJSi_4E",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codex5.jpg"
-  },
-  {
-   "id": 127152,
-   "nom": "I Am Jesus Christ",
-   "date": "2026-12-11",
-   "genres": [
-    "Simulator",
-    "Adventure",
-    "Indie"
-   ],
-   "note": null,
-   "video": "2gQLDdSy2cU",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobvrb.jpg"
-  },
-  {
-   "id": 125642,
-   "nom": "Path of Exile 2",
-   "date": "2026-12-11",
-   "genres": [
-    "Role-playing (RPG)",
-    "Hack and slash/Beat 'em up",
-    "Adventure"
-   ],
-   "note": null,
-   "video": "9OosC1E8TVM",
-   "affiche": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxst.jpg"
   }
  ]
 }
